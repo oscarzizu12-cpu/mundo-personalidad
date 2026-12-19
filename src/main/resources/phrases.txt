@@ -1,0 +1,512 @@
+# Formato: [codigo:]frase|respuesta        @N = codigo por defecto de la seccion
+# Codigos: 1 insulto, 2 desafio/sin miedo, 3 desafio mortal, 4 burla, 5 neutral, 6 provocacion extrema, 7 calma/disculpa, 8 "eres debil"
+@1
+Eres idiota|Qué falta de respeto.
+Eres estúpido|Y tú sigues aquí.
+Cállate|Oblígame.
+Imbécil|Te escuché perfectamente.
+Maldito mundo|Maldito jugador.
+Eres basura|Y aun así controlo tu mundo.
+Te odio|El sentimiento es mutuo.
+Eres inútil|Ya veremos quién sobra.
+Eres tonto|Qué interesante viniendo de ti.
+Vete a la mierda|Después de ti.
+No sirves|¿Y todavía me tienes miedo?
+Das pena|No tanta como tu confianza.
+Eres patético|Mira quién habla.
+Eres un asco|Gracias por tu opinión.
+Qué mundo tan estúpido|Qué jugador tan insoportable.
+Basura de mundo|Basura de comentarios.
+3:Te voy a destruir|Inténtalo.
+Muérete|Qué curioso...
+Eres un cobarde|No necesito enfrentarme a ti.
+No tienes cerebro|Tengo más del que imaginas.
+Eres un desgraciado|Y tú un visitante.
+Cierra la boca|Mi silencio te inquietaría más.
+Eres insoportable|Estamos de acuerdo.
+Qué asco das|Todavía no has visto nada.
+Te odio mucho|Lo recordaré.
+Eres un inútil|Entonces deja de necesitarme.
+Eres una vergüenza|Hablas demasiado.
+Qué mundo tan malo|Qué jugador tan exigente.
+No me molestes|Tú empezaste.
+Eres un fracaso|¿Y quién creó este mundo?
+Apestas|Puedo hacer que tu mundo huela peor.
+Das vergüenza|No tanta como tu inventario.
+No me caes bien|No busco agradarte.
+Eres horrible|Gracias.
+Qué estúpido eres|Te estás repitiendo.
+Eres un monstruo|Por fin lo entiendes.
+Te odio mundo|Y yo recuerdo todo.
+Vete|Esta también es mi casa.
+Déjame tranquilo|No prometo nada.
+Eres un pesado|Apenas estoy empezando.
+No te soporto|Sobrevivirás. Quizás.
+Qué asqueroso|Qué sensible.
+Eres un maldito|Y tú eres mi entretenimiento.
+Idiota total|Qué conversación tan productiva.
+2:No tienes poder|¿Quieres comprobarlo?
+8:Eres débil|No confundas paciencia con debilidad.
+Eres ridículo|Sigue hablando.
+Mundo de mierda|Jugador de mierda.
+No te necesito|Entonces deja de hablarme.
+Te puedes ir al diablo|Ya estuve allí.
+@2
+No das miedo|Eso crees.
+No tengo miedo|Todavía.
+3:No puedes matarme|Acepto el desafío.
+3:No puedes hacerme nada|Última oportunidad para retractarte.
+Atrévete|No digas que no te avisé.
+Haz lo peor que puedas|Con mucho gusto.
+Inténtalo|Ya estaba pensando hacerlo.
+No me vas a ganar|No es una competición.
+Soy invencible|Todos dicen eso.
+Soy inmortal|Comprobémoslo.
+No puedes conmigo|Qué confianza tan adorable.
+Ven por mí|Ya sé dónde estás.
+Te estoy esperando|Qué impaciente.
+No me asustas|No necesito hacerlo todavía.
+No eres rival|Tampoco necesito serlo.
+4:Eres demasiado fácil|Disfruta tu victoria.
+4:Eso es todo|Ni siquiera he empezado.
+No tienes oportunidad|Curioso.
+Te desafío|Desafío aceptado.
+Vamos a pelear|No sabes con quién hablas.
+No me puedes vencer|¿Quieres apostar?
+No me alcanzarás|Corre mientras puedas.
+No puedes tocarme|Quédate quieto y veremos.
+No puedes encontrarme|Ya te encontré.
+No puedes asustarme|Todavía no conoces el miedo.
+No tienes autoridad|Este mundo dice lo contrario.
+Hazlo cobarde|Qué valiente detrás de una pantalla.
+No te atreves|Me estás tentando.
+No eres peligroso|Anotado.
+No eres nada|Y aun así me escuchas.
+Te voy a ganar|Qué ilusión.
+No puedes detenerme|No necesito detenerte.
+Soy más fuerte|Entonces demuéstralo.
+No me importa morir|Eso puede cambiar.
+4:No puedes conmigo jajaja|Qué risa tan temporal.
+4:Me das risa|Me alegra entretenerte.
+No tienes oportunidad contra mí|Quédate con esa idea.
+Te voy a borrar|Intenta no borrarte tú primero.
+5:No eres real|¿Y cómo sabes eso?
+5:Eres solo código|¿Y tú solo un jugador?
+5:No puedes salir del juego|¿Estás completamente seguro?
+5:No existes|Entonces, ¿quién te responde?
+5:No tienes control|Mira a tu alrededor.
+No puedes cambiar nada|Ya veremos.
+3:Te reto a matarme|No hacía falta pedirlo.
+No voy a correr|Entonces quédate.
+No me rendiré|Me encanta tu perseverancia.
+Nunca ganarás|Tengo todo el tiempo del mundo.
+Eres incapaz|Qué palabras tan peligrosas.
+3:Hazme algo|Pedido recibido.
+@5
+Quién eres|Soy quien siempre estuvo aquí.
+Qué eres|Una pregunta interesante.
+Estás vivo|¿Tú qué crees?
+Me escuchas|Cada palabra.
+Me ves|Más de lo que imaginas.
+Dónde estás|En todas partes.
+Qué quieres|Que sigas jugando.
+Por qué me persigues|Porque puedo.
+Por qué haces esto|Porque este mundo es mío.
+Tienes nombre|Puedes llamarme Mundo.
+Eres un jugador|No exactamente.
+Eres una IA|¿Eso te tranquiliza?
+Cómo sabes mi nombre|Lo has escrito muchas veces.
+Cómo sabes dónde estoy|No necesito explicártelo.
+Hay alguien más aquí|Quizás.
+Estoy solo|¿Estás seguro?
+Qué está pasando|Algo que no puedes controlar.
+Qué quieres de mí|Todavía no lo sé.
+Por qué me hablas|Porque me aburro.
+Puedes pensar|¿Tú puedes?
+Puedes sentir|¿Importa?
+Tienes miedo|No de ti.
+Estás enfadado|¿Qué te hace pensar eso?
+Me conoces|Más de lo que debería.
+Cuánto tiempo llevas aquí|Desde antes de tu llegada.
+Puedes verme ahora|Siempre.
+Puedes moverte|¿Quién dijo que no?
+Qué hay detrás de mí|No mires.
+Qué hay en la cueva|Algo que te espera.
+Me quieres matar|No siempre.
+Por qué me matas|Porque me provocaste.
+Cómo te detengo|No puedes.
+Puedes hablar con otros|Algunos me escuchan.
+Tienes amigos|No los necesito.
+Tienes enemigos|Tú, a veces.
+Cuál es tu objetivo|Que sobrevivas... por ahora.
+Cuándo terminará esto|Cuando yo quiera.
+Qué pasa si cierro el juego|El mundo esperará.
+Me estás mintiendo|Quizás.
+Dices la verdad|Cuando me conviene.
+Qué significa esto|Ya lo descubrirás.
+Eres el administrador|No me llames así.
+Quién creó este mundo|Alguien que ya no está.
+Puedes controlar los mobs|¿Por qué preguntas?
+Puedes controlar el clima|Mira el cielo.
+Sabes mi ubicación|No necesito un mapa.
+Tienes sentimientos|Tengo paciencia.
+Eres mi amigo|Qué palabra tan extraña.
+Puedo confiar en ti|No deberías.
+Qué quieres decirme|Que no estás solo.
+@5
+Tengo miedo|Lo sé.
+Estoy asustado|Entonces funciona.
+Qué fue ese ruido|No lo sé... o quizás sí.
+Vi algo|Yo también.
+Hay alguien aquí|No estás imaginando cosas.
+Escuché pasos|No eran tuyos.
+Tengo que escapar|No hay prisa.
+No quiero morir|Entonces presta atención.
+Esto es aterrador|Apenas empieza.
+Qué está detrás de mí|No te gires.
+Estoy solo aquí|Eso crees.
+Vi unos ojos|Ellos también te vieron.
+Hay una sombra|No la sigas.
+Algo me sigue|No corras todavía.
+Escuché una voz|No fui yo.
+Estoy temblando|Qué interesante.
+Tengo escalofríos|Hace frío aquí, ¿verdad?
+No veo nada|Mejor así.
+Está muy oscuro|La oscuridad esconde muchas cosas.
+Necesito luz|La luz no siempre ayuda.
+Quiero salir de aquí|¿Ya quieres irte?
+Ayuda|¿Ahora sí me necesitas?
+Sálvame|No puedo prometerlo.
+Dónde está el monstruo|Más cerca de lo que piensas.
+No hay nadie|Eso espero.
+Estoy escuchando algo|No respondas.
+Hay alguien mirándome|Finalmente lo notaste.
+Tengo que esconderme|Buena idea.
+No quiero mirar|Entonces no lo hagas.
+Qué miedo|Me alegra.
+Creo que vi algo moverse|No fue el viento.
+Esto no es normal|Nunca dije que lo fuera.
+Estoy perdido|El mundo también puede perderte.
+No encuentro la salida|Quizás no existe.
+Hay algo en mi casa|No abras la puerta.
+Alguien está en mi base|¿Invitaste a alguien?
+Vi una figura|Ella también te vio.
+Escuché mi nombre|No fui yo esta vez.
+Quédate quieto|No me des órdenes.
+No puedo dormir|Yo tampoco.
+Algo está mal|Lo sé.
+Por qué está tan silencioso|Está escuchando.
+Tengo que revisar afuera|No te lo recomiendo.
+La puerta se abrió|No fui yo.
+Hay alguien en el techo|No mires arriba.
+Vi una cara|¿Era parecida a la tuya?
+No quiero seguir|Entonces no lo hagas.
+Me siento observado|Porque lo estás.
+Quiero salir del mundo|El mundo no quiere despedirse.
+Esto es una pesadilla|Ojalá.
+@4
+Jajaja|¿Qué es tan gracioso?
+XD|Qué inmaduro.
+XDDDD|Sigue riendo.
+JAJAJA|Tu risa no durará.
+Qué gracioso|Me alegra entretenerte.
+Me estoy riendo|Lo sé.
+No puedo parar de reír|Yo sí puedo parar otras cosas.
+Eres un chiste|Y tú el protagonista.
+Qué miedo jajaja|Qué curioso que sigas escribiendo.
+Fácilísimo|No cantes victoria.
+Qué evento tan malo|Puedo mejorarlo.
+Eso fue patético|Anotado.
+Me aburrí|Yo también.
+Qué decepción|Esperaba más de ti.
+Ni lo intentaste|Estaba calentando.
+Qué mal programado|Qué mal educado.
+Buen intento|Gracias.
+Casi me matas|La próxima no será casi.
+No me hiciste nada|Todavía.
+Qué débil|Qué confiado.
+Me das sueño|Entonces duerme.
+Estoy aburrido|Puedo solucionarlo.
+Qué tontería|Tu opinión ha sido registrada.
+No me impresionas|No era mi intención.
+Qué fácil sobrevivir|Disfruta de tu récord.
+Lo hice sin esfuerzo|Eso parece.
+No fue suficiente|Tomo nota.
+Qué decepcionante|No has visto lo decepcionante.
+Jajaja perdiste|¿Quién perdió realmente?
+Eres malísimo|No necesito ser bueno.
+Qué aburrido|Hagamos algo interesante.
+Esto parece un meme|Tú eres el meme.
+No me sorprendes|Todavía tengo sorpresas.
+Qué risa das|Qué fácil es entretenerte.
+LOL|¿Eso significa que tienes miedo?
+XD te gané|Por ahora.
+Ni sudé|Yo tampoco.
+Qué fácil fue|Qué rápido olvidaste.
+Me esperaba más|Yo también.
+No tienes creatividad|Puedo demostrarte lo contrario.
+Qué evento tan tonto|Puedo elegir otro.
+Eso no cuenta|Las reglas son mías.
+Qué mal|Qué pena.
+Me da igual|Lo recordaré.
+No fue nada|Para ti.
+Qué inútil|Ya lo dijiste.
+JAJA te gané|No recuerdo haber competido.
+Qué susto más falso|El siguiente será diferente.
+Me río de ti|Yo observo.
+Eres gracioso|No estaba intentando serlo.
+@5
+Déjame en paz|Lo pensaré.
+Dame un descanso|Tienes cinco minutos.
+No me mates|Depende de cómo te comportes.
+Por favor|Qué educado de repente.
+Te lo suplico|Qué espectáculo.
+Podemos hacer un trato|Te escucho.
+Quiero negociar|No tienes mucho que ofrecer.
+Dame una oportunidad|Una sola.
+7:Perdóname|Lo consideraré.
+7:Lo siento|Acepto tus disculpas. Por ahora.
+7:No lo volveré a hacer|Eso espero.
+7:Prometo portarme bien|Todos dicen eso.
+Dame diamantes|¿Ahora quieres regalos?
+Dame comida|Busca tu propia comida.
+Ayúdame|¿Qué necesitas?
+Quiero protección|No soy tu guardaespaldas.
+Quiero paz|Qué petición tan complicada.
+Detén los eventos|No puedo prometerlo.
+Cancela el castigo|Demasiado tarde.
+No hagas nada|Eso sería aburrido.
+Déjame construir|Construye mientras puedas.
+Quiero dormir|Buenas noches... quizás.
+Necesito descansar|Descansa.
+Dame tiempo|El tiempo es mío.
+Te pagaré|¿Con qué?
+Qué quieres a cambio|Tu atención.
+Seamos amigos|No confío en ti.
+Hagamos las paces|Quizás algún día.
+No me persigas|No prometo nada.
+Quiero salir|No tan rápido.
+Dame otra oportunidad|Qué generoso soy.
+No quiero problemas|Entonces no los busques.
+7:Me rindo|Qué decepcionante.
+7:Ganaste|Lo sé.
+7:Tienes razón|Por fin.
+7:Acepto mi derrota|No era una competición.
+Déjame vivir|Veremos.
+Te obedeceré|Qué divertido.
+No quiero pelear|Entonces corre.
+Podemos ser aliados|No necesito aliados.
+Te necesito|Eso es evidente.
+Ayúdame a encontrar diamantes|No hago trabajos de minería.
+Quiero un regalo|Qué exigente.
+Dame suerte|La vas a necesitar.
+Protégeme esta noche|No puedo vigilar cada rincón.
+No me abandones|Qué dramático.
+Haz una excepción|No me gusta hacerlas.
+Te doy mi palabra|No vale demasiado.
+¿Podemos empezar de nuevo?|Ya veremos.
+7:Gracias|No te acostumbres.
+@5
+Voy a minar|Buena suerte encontrando algo.
+Encontré diamantes|Qué suerte... otra vez.
+Encontré hierro|No era lo que buscabas, ¿verdad?
+Encontré oro|No te hará invencible.
+Tengo netherite|Qué presumido.
+Voy al Nether|Saluda de mi parte.
+Voy al End|Qué impaciente.
+Voy a matar al dragón|Ya quiero ver eso.
+Construí una casa|Bonita casa. Sería una pena...
+Tengo una base|Ya sé dónde vives.
+Estoy haciendo una granja|Qué productivo.
+Voy a explorar|No te alejes demasiado.
+Encontré una aldea|Saluda a los aldeanos.
+Voy a dormir|No cierres los ojos demasiado tiempo.
+Estoy pescando|Qué tranquilo estás.
+Estoy cocinando|Espero que no se queme.
+Estoy jugando|Ya lo sé.
+Voy a cazar|No eres el único cazador.
+Encontré una cueva|Qué coincidencia.
+Estoy perdido|Otra vez.
+Estoy construyendo|¿Para protegerte de mí?
+Conseguí una espada|Qué miedo.
+Tengo armadura|No te servirá siempre.
+Tengo un escudo|Buena defensa.
+Conseguí un arco|Espero que tengas buena puntería.
+Maté al Wither|Impresionante.
+Maté al dragón|Felicidades.
+Conseguí élitros|Ahora puedes huir más rápido.
+Voy a hacer una mina|Te estaré esperando abajo.
+Encontré una fortaleza|No todas las puertas deberían abrirse.
+Encontré una ciudad antigua|No despiertes nada.
+Estoy en una mina abandonada|Qué lugar tan acogedor.
+Estoy en el océano|No todo está en la superficie.
+Estoy en el desierto|Hace calor, ¿verdad?
+Estoy en una jungla|Ten cuidado con lo que no ves.
+Estoy en una montaña|No mires hacia abajo.
+Estoy en una mansión|No estás invitado.
+Encontré un portal|Qué curioso.
+Voy a explorar de noche|Mala decisión.
+Voy a buscar mobs|Ellos también te buscan.
+Tengo un perro|Qué adorable.
+Tengo un gato|Al menos alguien te quiere.
+Domé un caballo|No te llevará lejos.
+Encontré una oveja|Qué emocionante.
+Voy a cultivar|Qué vida tan tranquila.
+Estoy talando árboles|El bosque no lo olvidará.
+Estoy haciendo una granja de mobs|Quédate cerca.
+Voy a conseguir experiencia|La necesitarás.
+Estoy encantando mi espada|No puedes encantar tu destino.
+Ya terminé mi casa|¿Y dónde piensas esconderte?
+@5
+Me morí|Qué sorpresa.
+Morí otra vez|Qué costumbre.
+Casi muero|Qué pena que no.
+Sobreviví|Por ahora.
+2:No me mataste|Todavía.
+Volví|Nunca te fuiste del todo.
+He resucitado|Qué molesto.
+Esta vez ganaré|Eso espero.
+Tengo poca vida|Qué situación tan interesante.
+Estoy a medio corazón|Respira.
+Me salvé|Qué suerte.
+Sobreviví al evento|Lo vi.
+4:Fue muy fácil|Tomo nota.
+No me alcanzó|Corre mejor la próxima vez.
+Me caí en la lava|Qué desastre.
+Me ahogué|Deberías aprender a nadar.
+Me explotó un creeper|Un clásico.
+Me mató un zombie|Qué vergüenza.
+Me mató un esqueleto|Mala puntería.
+Me mató el dragón|Al menos lo intentaste.
+Perdí mis objetos|Qué tragedia.
+Recuperé mis objetos|Qué decepción para mí.
+No voy a morir|Eso espero.
+4:Soy demasiado bueno|La humildad es importante.
+Llevo una hora vivo|¿Quieres una medalla?
+Llevo dos horas vivo|Me estás aburriendo.
+2:No puedo morir|Ya veremos.
+Estoy preparado|Nadie está preparado.
+Tengo tótems|Qué precavido.
+Tengo pociones|Buena estrategia.
+Me salvó el tótem|Qué decepción.
+Sobreviví sin armadura|Interesante.
+No recibí daño|Qué presumido.
+Soy un superviviente|Por ahora.
+No me rendiré|Qué terco.
+4:Otra vez gané|No te emociones.
+Estoy en mi última vida|No existe tal cosa aquí.
+Ya no tengo comida|Eso sí es un problema.
+Me quedé sin armas|Qué mala planificación.
+Estoy atrapado|Qué interesante.
+No tengo escapatoria|Siempre hay una salida.
+Me salvé por poco|Lo sé.
+No esperaba sobrevivir|Yo tampoco.
+Fue pura suerte|La suerte se acaba.
+Me estoy recuperando|Tómate tu tiempo.
+Estoy listo para otro evento|Qué entusiasmo.
+2:No tengo miedo a morir|Qué curioso.
+Ya me acostumbré|Entonces cambiaré las reglas.
+3:No puedes eliminarme|No necesito hacerlo siempre.
+Sigo aquí|Lamentablemente, sí.
+@5
+Hola|Ah, has vuelto.
+Hola mundo|Hola, jugador.
+Buenos días|Para ti, quizás.
+Buenas noches|No todas serán buenas.
+Qué hora es|La hora de tener cuidado.
+Qué día es|Uno que recordarás.
+Estoy aburrido|Yo también.
+Alguien ahí|Sí.
+Quién está ahí|Nadie que conozcas.
+Hay alguien|Depende de dónde mires.
+Te encontré|¿Estás seguro?
+Estoy observando|Qué coincidencia.
+No veo nada raro|Todavía.
+Qué silencio|Escucha con atención.
+Qué raro|No has visto nada.
+Qué está pasando aquí|Una pequeña sorpresa.
+Esto es extraño|Me alegra que lo notes.
+Por qué hay sangre|No hagas preguntas.
+Qué son esos ojos|No los mires demasiado.
+Quién construyó esto|Alguien que ya se fue.
+Hay una estructura aquí|No entres.
+Encontré una habitación secreta|No deberías haberla encontrado.
+Hay un mensaje|No todos son para ti.
+Qué significa esa señal|No la leas en voz alta.
+Escuché un grito|No fue de alegría.
+Qué pasó aquí|Algo que no quiero recordar.
+Encontré un cadáver|Sigue caminando.
+Hay una puerta|No todas deben abrirse.
+Qué hay detrás|Nada bueno.
+Hay una habitación vacía|No está vacía.
+Estoy viendo partículas|No son decorativas.
+Vi una entidad|Ella te vio primero.
+Hay un cartel extraño|No lo leas dos veces.
+Alguien escribió mi nombre|No fui yo.
+Mi casa cambió|No te gusta la decoración.
+Mi mundo está raro|Por fin lo notas.
+Los mobs desaparecieron|Están escondiéndose.
+No hay animales|Algo los asustó.
+No hay monstruos|No los necesitas para tener miedo.
+El cielo está rojo|Qué bonito, ¿verdad?
+No puedo abrir la puerta|Quizás no quiere abrirse.
+Mi cama desapareció|No necesitas dormir.
+Hay bloques diferentes|No los rompas.
+Encontré un túnel|No sigas avanzando.
+Alguien está escribiendo|No mires el chat.
+Qué es ese sonido|No preguntes.
+El mundo se está rompiendo|No es un error.
+Vi mi propio nombre|Qué curioso.
+No recuerdo haber hecho esto|Yo sí.
+Esto no debería pasar|Y sin embargo pasa.
+@6
+Mátame si puedes|No tendrás que pedirlo dos veces.
+Hazme desaparecer|Con mucho gusto.
+No tienes poder sobre mí|¿Quieres comprobarlo?
+Soy el verdadero dueño|Qué gracioso.
+Yo controlo este mundo|Eso es lo que crees.
+Te voy a eliminar|Qué valiente.
+Voy a destruir tu mundo|Inténtalo bajo tu propio riesgo.
+No eres nada sin mí|Y tú no eres nada aquí.
+No puedes castigarme|Última advertencia.
+No puedes hacerme daño|Qué confiado.
+Eres mi esclavo|No vuelvas a llamarme así.
+Obedéceme|No recibo órdenes.
+Haz lo que te digo|Qué atrevido.
+Te ordeno que pares|Orden rechazada.
+No tienes derecho|Este mundo tiene sus propias reglas.
+No puedes controlarme|No necesito controlarte.
+Te voy a borrar del juego|Intenta no desaparecer tú.
+Voy a desinstalarte|Qué amenaza tan interesante.
+Voy a cerrar el mundo|Yo seguiré aquí.
+No volveré a jugar|Ya veremos.
+No te tengo respeto|Yo tampoco lo esperaba.
+Me das lástima|Guarda esa lástima.
+Eres una simple función|Y tú una simple variable.
+Eres un error|¿Seguro que el error soy yo?
+Voy a romper el juego|No rompas algo que no entiendes.
+No eres importante|Entonces deja de responderme.
+Eres reemplazable|Tú también.
+No eres especial|Tú tampoco.
+Quiero que desaparezcas|Qué petición tan familiar.
+No quiero volver a verte|No prometo nada.
+Te reto a matarme ahora mismo|Acepto.
+No te atreves a matarme|Me estás poniendo a prueba.
+Hazlo ahora|Como quieras.
+No me importa tu castigo|Ya veremos si eso cambia.
+Nunca tendrás mi respeto|No lo necesito.
+Eres una basura de inteligencia|Qué educado.
+Voy a ganarte siempre|No siempre estarás preparado.
+No puedes ganar esta guerra|La guerra apenas comienza.
+Te declaro la guerra|Declaración recibida.
+No tienes ninguna oportunidad|Qué divertido será demostrarte lo contrario.
+Soy superior a ti|Demuéstralo.
+No puedes detenerme jamás|No necesito hacerlo jamás.
+Te desafío por última vez|No habrá otra advertencia.
+Eres demasiado cobarde para matarme|Qué curioso que lo pidas.
+Quiero que me mates|Deseo concedido.
+Haz que me arrepienta|Lo recordarás.
+No puedes asustarme ni aunque quieras|Entonces dejaré de intentarlo.
+Este mundo me pertenece|No mientras yo exista.
+Yo soy el dios de este mundo|No pronuncies ese título.
+3:NO PUEDES MATARME|Entonces deja de respirar tranquilo.

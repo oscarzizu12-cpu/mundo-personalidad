@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "mundopersonalidad",
+	"version": "${version}",
+	"name": "El Mundo Tiene Personalidad",
+	"description": "El mundo escucha el chat y responde entre 5 y 30 segundos despues. Funciona junto al datapack MundoAsesino.",
+	"authors": [
+		"MundoAsesino"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mundoasesino.personalidad.MundoPersonalidad"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

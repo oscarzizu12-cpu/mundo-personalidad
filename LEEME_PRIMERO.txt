@@ -1,0 +1,31 @@
+EL MUNDO TIENE PERSONALIDAD - MOD DEL CHAT (Fabric 1.21.11)
+============================================================
+Que hace: lee lo que escribes en el chat, reconoce 500 frases (aunque tengan faltas, tildes o MAYUSCULAS),
+responde entre 5 y 30 segundos DESPUES (nunca antes ni despues) y le avisa al datapack MundoAsesino
+para subir el enfado y activar castigos. Tambien recuerda lo que dijiste y lo menciona ~30 min despues.
+
+COMO COMPILARLO CON GITHUB (sin instalar nada)
+1. Crea una cuenta gratis en https://github.com
+2. Arriba a la derecha: "+"  ->  "New repository". Ponle de nombre: mundopersonalidad
+   (marcalo Public o Private, da igual)  ->  "Create repository".
+3. En la pagina del repositorio nuevo pulsa "uploading an existing file".
+4. Abre ESTA carpeta (la que contiene este archivo), selecciona TODO lo que hay dentro
+   (incluida la carpeta oculta ".github") y arrastralo a la pagina de GitHub.
+   IMPORTANTE: tienen que subirse tambien las carpetas src, gradle y la carpeta .github.
+   Si no ves ".github" porque esta oculta: en Windows activa "Elementos ocultos"; en Mac pulsa Cmd+Shift+punto.
+5. Abajo pulsa "Commit changes".
+6. Entra a la pestana "Actions". Veras una tarea "build" en marcha (amarilla). Espera 2-4 minutos.
+7. Cuando salga con un check verde, entra en esa tarea y abajo, en "Artifacts", descarga "MundoPersonalidad-jar".
+8. Dentro del zip descargado hay varios .jar. Usa el que se llama  mundopersonalidad-1.0.0.jar
+   (NO el que termina en -sources).
+
+SI SALE UNA X ROJA: abre la tarea, entra en "build", copia el mensaje de error (las lineas en rojo) y pasaselo a Claude.
+
+INSTALARLO
+- Necesitas Minecraft 1.21.11 con Fabric Loader y el mod "Fabric API".
+- Copia  mundopersonalidad-1.0.0.jar  y el Fabric API a la carpeta  .minecraft/mods
+- Copia el datapack (MundoAsesino.zip) a  .minecraft/saves/<tu mundo>/datapacks
+- Entra al mundo y escribe  /function mw:start
+- Prueba escribiendo en el chat:  no das miedo   (el mundo responde a los 5-30 segundos)
+
+CONFIGURACION: se crea sola en  config/mundo_personalidad.json  (tiempos, probabilidades, memoria, etc.)
