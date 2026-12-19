@@ -31,6 +31,25 @@ public class Config {
     /** Si es false, el mundo ignora preguntas y comentarios normales y solo responde a provocaciones. */
     public boolean respondNeutral = true;
 
+    // ---------------------------------------------------------------- IA (opcional)
+    /** Si es true y hay clave de API, el mundo contesta con una IA en vez de solo con la tabla de frases. */
+    public boolean aiEnabled = false;
+    /** Tu clave de API de Anthropic. Tambien vale la variable de entorno ANTHROPIC_API_KEY. NO la compartas. */
+    public String aiApiKey = "";
+    public String aiModel = "claude-haiku-5-5";
+    public String aiUrl = "https://api.anthropic.com/v1/messages";
+    /** "always": la IA contesta todo (menos los castigos). "fallback": solo cuando la frase no esta en la tabla. */
+    public String aiMode = "always";
+    public int aiMaxTokens = 120;
+    public int aiTimeoutSeconds = 15;
+    /** Cuantos intercambios recuerda la IA por jugador dentro de la partida. */
+    public int aiHistoryTurns = 6;
+    /** Tiempo minimo entre dos respuestas al mismo jugador cuando la IA esta activa. */
+    public int aiCooldownSeconds = 6;
+    /** Pausa dramatica extra antes de mostrar la respuesta de la IA. */
+    public int aiDelayMinSeconds = 2;
+    public int aiDelayMaxSeconds = 6;
+
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
 
     public static Config load() {
@@ -61,5 +80,14 @@ public class Config {
         if (delayMinSeconds < 1) delayMinSeconds = 1;
         if (delayMaxSeconds < delayMinSeconds) delayMaxSeconds = delayMinSeconds;
         if (fuzzyThreshold < 0.5 || fuzzyThreshold > 1.0) fuzzyThreshold = 0.82;
+        if (aiUrl == null || aiUrl.isBlank()) aiUrl = "https://api.anthropic.com/v1/messages";
+        if (aiModel == null || aiModel.isBlank()) aiModel = "claude-haiku-5-5";
+        if (aiMode == null || !(aiMode.equalsIgnoreCase("always") || aiMode.equalsIgnoreCase("fallback"))) aiMode = "always";
+        aiMaxTokens = Math.max(30, Math.min(400, aiMaxTokens));
+        aiTimeoutSeconds = Math.max(3, Math.min(60, aiTimeoutSeconds));
+        aiHistoryTurns = Math.max(0, Math.min(12, aiHistoryTurns));
+        aiCooldownSeconds = Math.max(0, aiCooldownSeconds);
+        if (aiDelayMinSeconds < 0) aiDelayMinSeconds = 0;
+        if (aiDelayMaxSeconds < aiDelayMinSeconds) aiDelayMaxSeconds = aiDelayMinSeconds;
     }
 }

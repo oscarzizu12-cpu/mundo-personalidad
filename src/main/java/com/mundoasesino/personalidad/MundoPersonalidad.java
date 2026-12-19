@@ -4,9 +4,9 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.message.v1.ServerMessageEvents;
+import net.minecraft.class_3222;
+import net.minecraft.class_5218;
 import net.minecraft.server.MinecraftServer;
-import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.level.storage.LevelResource;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -42,39 +42,84 @@ public class MundoPersonalidad implements ModInitializer {
     public void onInitialize() {
         config = Config.load();
         Frases.cargar();
+        if (config.aiEnabled && !IA.activa(config)) {
+            LOGGER.warn("IA activada pero falta la clave: pon aiApiKey en config/mundo_personalidad.json o la variable ANTHROPIC_API_KEY");
+        } else if (IA.activa(config)) {
+            LOGGER.info("El mundo hablara con IA (modelo {})", config.aiModel);
+        }
 
         ServerLifecycleEvents.SERVER_STARTED.register(s -> {
             servidor = s;
-            Memoria.cargar(s.getWorldPath(LevelResource.ROOT).resolve("mundo_personalidad_memoria.json"));
+            Memoria.cargar(s.method_27050(class_5218.field_24188).resolve("mundo_personalidad_memoria.json"));
         });
         ServerLifecycleEvents.SERVER_STOPPING.register(s -> Memoria.guardar());
         ServerLifecycleEvents.SERVER_STOPPED.register(s -> {
             servidor = null;
             COLA.clear();
             PENDIENTES.clear();
+            IA.reset();
         });
         ServerTickEvents.END_SERVER_TICK.register(s -> alTick());
-        ServerMessageEvents.CHAT_MESSAGE.register((mensaje, jugador, parametros) -> alChat(jugador, mensaje.signedContent()));
+        ServerMessageEvents.CHAT_MESSAGE.register((mensaje, jugador, parametros) -> alChat(jugador, mensaje.method_44862()));
         LOGGER.info("El mundo ahora escucha el chat.");
     }
 
     // ------------------------------------------------------------------ chat
-    private static void alChat(ServerPlayer jugador, String texto) {
+    private static void alChat(class_3222 jugador, String texto) {
         Config cfg = config;
         if (cfg == null || !cfg.enabled || servidor == null) return;
         if (texto == null || texto.isBlank()) return;
-        UUID id = jugador.getUUID();
+        UUID id = jugador.method_5667();
         if (PENDIENTES.contains(id)) return;                       // ya va a responderle
+        boolean ia = IA.activa(cfg);
+        long espera = (ia ? cfg.aiCooldownSeconds : cfg.cooldownSeconds) * 20L;
         Long ultima = ULTIMA.get(id);
-        if (ultima != null && tick - ultima < cfg.cooldownSeconds * 20L) return;   // anti-spam
+        if (ultima != null && tick - ultima < espera) return;      // anti-spam
 
         Buscador.Resultado res = Buscador.buscar(texto, cfg.fuzzyThreshold, RND);
-        if (res == null) return;
-        if (!cfg.respondNeutral && !Respuestas.esProvocacion(res.codigo()) && res.codigo() != 7) return;
+        String nombre = jugador.method_5477().getString();
 
-        String nombre = jugador.getName().getString();
-        Respuestas.Respuesta r = Respuestas.elegir(res, nombre, ULTIMO_TEXTO.get(id), cfg, RND);
-        programar(id, r, texto, false);
+        // Respuesta de la tabla de frases (puede ser un castigo con su aviso previo)
+        Respuestas.Respuesta tabla = null;
+        if (res != null && (ia || cfg.respondNeutral || Respuestas.esProvocacion(res.codigo()) || res.codigo() == 7)) {
+            tabla = Respuestas.elegir(res, nombre, ULTIMO_TEXTO.get(id), cfg, RND);
+        }
+
+        // Con IA: ella escribe la respuesta, salvo cuando toca un castigo (esos llevan su aviso escrito)
+        boolean usaIA = ia && (tabla == null || tabla.extra() == 0)
+                && ("always".equalsIgnoreCase(cfg.aiMode) || res == null);
+        if (usaIA) {
+            responderConIA(cfg, id, nombre, texto, res, tabla);
+            return;
+        }
+        if (tabla == null) return;
+        programar(id, tabla, texto, false);
+    }
+
+    /** Pide la respuesta a la IA sin bloquear el juego; si falla, responde la tabla de siempre. */
+    private static void responderConIA(Config cfg, UUID id, String nombre, String texto,
+                                       Buscador.Resultado res, Respuestas.Respuesta tabla) {
+        int codigo = res != null ? res.codigo() : 5;
+        PENDIENTES.add(id);
+        IA.responder(cfg, id, nombre, texto, codigo, Memoria.ultimas(id, 3)).whenComplete((dicho, error) -> {
+            Config c = config;
+            if (c == null) {
+                PENDIENTES.remove(id);
+                return;
+            }
+            Respuestas.Respuesta fin;
+            if (error == null && dicho != null) {
+                fin = new Respuestas.Respuesta(dicho, codigo, 0);
+            } else if (tabla != null) {
+                fin = tabla;
+            } else {
+                PENDIENTES.remove(id);
+                return;
+            }
+            int min = c.aiDelayMinSeconds * 20;
+            int max = Math.max(min, c.aiDelayMaxSeconds * 20);
+            COLA.add(new Programado(id, tick + min + RND.nextInt(max - min + 1), fin, texto, false));
+        });
     }
 
     /** Siempre entre delayMinSeconds y delayMaxSeconds (5 a 30 s por defecto), nunca antes ni despues. */
@@ -106,9 +151,9 @@ public class MundoPersonalidad implements ModInitializer {
     private static void entregar(MinecraftServer s, Programado p) {
         UUID id = p.id();
         PENDIENTES.remove(id);
-        ServerPlayer jugador = s.getPlayerList().getPlayer(id);
+        class_3222 jugador = s.method_3760().method_14602(id);
         if (jugador == null) return;
-        String nombre = jugador.getName().getString();
+        String nombre = jugador.method_5477().getString();
         Respuestas.Respuesta r = p.respuesta();
 
         ULTIMA.put(id, tick);
@@ -125,8 +170,8 @@ public class MundoPersonalidad implements ModInitializer {
 
     private static void revisarRecuerdos(MinecraftServer s) {
         Config cfg = config;
-        for (ServerPlayer jugador : s.getPlayerList().getPlayers()) {
-            UUID id = jugador.getUUID();
+        for (class_3222 jugador : s.method_3760().method_14571()) {
+            UUID id = jugador.method_5667();
             if (PENDIENTES.contains(id)) continue;
             Long ultima = ULTIMA.get(id);
             if (ultima != null && tick - ultima < cfg.cooldownSeconds * 20L) continue;
@@ -155,7 +200,7 @@ public class MundoPersonalidad implements ModInitializer {
 
     private static void comando(MinecraftServer s, String c) {
         try {
-            s.getCommands().performPrefixedCommand(s.createCommandSourceStack().withSuppressedOutput(), c);
+            s.method_3734().method_44252(s.method_3739().method_9217(), c);
         } catch (Exception e) {
             LOGGER.warn("Comando fallido: {}", c, e);
         }

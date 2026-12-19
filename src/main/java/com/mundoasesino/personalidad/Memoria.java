@@ -74,6 +74,15 @@ public final class Memoria {
         return null;
     }
 
+    /** Las ultimas n provocaciones del jugador (para que la IA las mencione). */
+    public static synchronized List<String> ultimas(UUID id, int n) {
+        List<String> out = new ArrayList<>();
+        List<Recuerdo> lista = datos.get(id.toString());
+        if (lista == null) return out;
+        for (int i = Math.max(0, lista.size() - n); i < lista.size(); i++) out.add(lista.get(i).frase);
+        return out;
+    }
+
     public static String limpiar(String s) {
         if (s == null) return "";
         s = s.replaceAll("\\p{Cntrl}", " ").strip();
